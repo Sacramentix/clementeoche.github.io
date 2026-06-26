@@ -1,1 +1,40 @@
-<p>hero works!</p>
+<section id="hero" data-screen-label="Hero" class="hero">
+  <canvas #net id="net" class="hero-canvas"></canvas>
+  <div class="hero-grid">
+    <div>
+      <div data-reveal class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Nantes, France · Developpeur Analyste &amp; explorateur d'IA
+      </div>
+      <h1 data-reveal data-reveal-delay="60" class="hero-title">
+        Moi c'est Clément EOCHE.
+        <span class="hero-title-grad">Je donne vie à des produits web et IA.</span>
+      </h1>
+      <p data-reveal data-reveal-delay="120" class="hero-lead">
+        Analyste développeur chez
+        <strong class="hero-strong">Euro-Information (CMAF)</strong>, j'aime comprendre un problème,
+        le cadrer avec les équipes et le faire livrer, sans jamais lâcher le code. Et quand je
+        rentre, je bricole des labos d'IA pour le plaisir.
+      </p>
+      <div data-reveal data-reveal-delay="180" class="hero-actions">
+        <a href="#projets" class="hero-btn-primary">Voir mes projets →</a>
+        <a href="#contact" class="hero-btn-secondary">Me contacter</a>
+      </div>
+    </div>
+
+    <!-- TERMINAL -->
+    <div data-reveal data-reveal-delay="220" class="terminal">
+      <div class="terminal-bar">
+        <span class="terminal-dot terminal-dot-red"></span>
+        <span class="terminal-dot terminal-dot-yellow"></span>
+        <span class="terminal-dot terminal-dot-green"></span>
+        <span class="terminal-label">clement@cmaf — zsh</span>
+      </div>
+      <div #term id="term" class="terminal-body"></div>
+    </div>
+  </div>
+  <div data-reveal data-reveal-delay="320" class="hero-scroll">
+    <span>SCROLL</span>
+    <span class="hero-scroll-arrow">↓</span>
+  </div>
+</section>
