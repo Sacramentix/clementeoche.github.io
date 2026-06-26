@@ -1,0 +1,159 @@
+.exp {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev2);
+  padding: 110px 36px;
+}
+
+.exp-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.exp-head {
+  margin-bottom: 60px;
+}
+
+.exp-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 18px;
+}
+
+.exp-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.exp-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.exp-item {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 40px;
+  padding: 34px 0;
+  border-top: 1px solid var(--border);
+}
+
+.exp-item-last {
+  border-bottom: 1px solid var(--border);
+}
+
+.exp-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.exp-meta {
+  font-size: 13px;
+  color: var(--faint);
+  margin-top: 6px;
+}
+
+.exp-role-line {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.exp-role {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  margin: 0;
+}
+
+.exp-company {
+  font-size: 15px;
+  color: var(--dim);
+}
+
+.exp-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--dim);
+  margin: 0 0 16px;
+  max-width: 64ch;
+}
+
+.exp-desc-plain {
+  margin: 0;
+}
+
+.exp-bullets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.exp-bullet {
+  font-size: 15px;
+  color: var(--text);
+  padding-left: 24px;
+  position: relative;
+}
+
+.exp-arrow {
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.exp-formation {
+  margin-top: 76px;
+}
+
+.exp-kicker-formation {
+  margin-bottom: 26px;
+}
+
+.exp-formation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.exp-card {
+  padding: 30px;
+  border-radius: 16px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+
+.exp-card-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--faint);
+  margin-bottom: 12px;
+}
+
+.exp-card-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.exp-card-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--dim);
+  margin: 0;
+}

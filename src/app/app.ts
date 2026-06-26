@@ -28,6 +28,8 @@ export class App implements AfterViewInit, OnDestroy {
     this.initActiveNav();
     this.initCursorGlow();
     this.initReveal();
+    this.initTilt();
+    this.initScheduler();
   }
 
   // ---- THEME ----
@@ -191,6 +193,62 @@ export class App implements AfterViewInit, OnDestroy {
       if (t < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
+  }
+
+  // ---- TILT CARDS ----
+  private initTilt(): void {
+    document.querySelectorAll('[data-tilt]').forEach((card) => {
+      const el = card as HTMLElement;
+      const onMove = (e: MouseEvent) => {
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - 0.5;
+        const py = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform =
+          'perspective(900px) rotateX(' +
+          -py * 4 +
+          'deg) rotateY(' +
+          px * 4 +
+          'deg) translateY(-4px)';
+        el.style.boxShadow = '0 28px 55px -24px rgba(0,0,0,0.32)';
+      };
+      const onLeave = () => {
+        el.style.transform = '';
+        el.style.boxShadow = '';
+      };
+      el.addEventListener('mousemove', onMove);
+      el.addEventListener('mouseleave', onLeave);
+      this.cleanupFns.push(() => {
+        el.removeEventListener('mousemove', onMove);
+        el.removeEventListener('mouseleave', onLeave);
+      });
+    });
+  }
+
+  // ---- SCHEDULER GRID ANIMATION ----
+  private initScheduler(): void {
+    const cells = Array.from(document.querySelectorAll('[data-cell]')) as HTMLElement[];
+    const votes = [0.7, 0, 0.4, 1, 0.7, 0, 0, 0.4, 0.7, 0, 0.4, 1];
+    const animateCells = () => {
+      cells.forEach((c, i) => {
+        setTimeout(() => {
+          const v = votes[i] || 0;
+          c.style.transition = 'background .4s, transform .4s';
+          c.style.background =
+            v > 0 ? 'oklch(0.62 0.16 152 / ' + (0.25 + v * 0.7) + ')' : '#eceae3';
+          if (v >= 1) c.style.transform = 'scale(1.06)';
+        }, i * 90);
+      });
+    };
+    const projSec = document.getElementById('projets');
+    const projCheck = () => {
+      if (projSec && projSec.getBoundingClientRect().top < window.innerHeight * 0.7) {
+        animateCells();
+        window.removeEventListener('scroll', projCheck);
+      }
+    };
+    window.addEventListener('scroll', projCheck, { passive: true });
+    this.cleanupFns.push(() => window.removeEventListener('scroll', projCheck));
+    projCheck();
   }
 
   ngOnDestroy(): void {

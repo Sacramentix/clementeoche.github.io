@@ -1,0 +1,287 @@
+.proj {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 110px 36px;
+}
+
+.proj-head {
+  margin-bottom: 54px;
+  max-width: 60ch;
+}
+
+.proj-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 18px;
+}
+
+.proj-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px;
+}
+
+.proj-sub {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--faint);
+  margin: 0;
+}
+
+.proj-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.proj-card {
+  border-radius: 20px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  padding: 34px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  transform-style: preserve-3d;
+}
+
+.proj-card-feature {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  overflow: hidden;
+  padding: 0;
+}
+
+.proj-feature-text {
+  padding: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.proj-tag {
+  align-self: flex-start;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  padding: 5px 11px;
+  border-radius: 100px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.proj-tag-accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.proj-tag-muted {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  color: var(--faint);
+}
+
+.proj-tag-signal {
+  background: var(--signal-soft);
+  color: var(--signal);
+}
+
+.proj-tag-dark {
+  background: rgba(255, 255, 255, 0.1);
+  color: #cdd6ff;
+}
+
+.proj-feature-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+}
+
+.proj-feature-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--dim);
+  margin: 0 0 22px;
+}
+
+.proj-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.proj-chip {
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  color: var(--dim);
+  font-weight: 500;
+}
+
+.proj-feature-visual {
+  position: relative;
+  background: linear-gradient(135deg, var(--accent), oklch(0.45 0.17 272));
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.scheduler {
+  width: 100%;
+  max-width: 280px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 20px 45px -12px rgba(0, 0, 0, 0.45);
+}
+
+.scheduler-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 14px;
+  color: #14130f;
+}
+
+.scheduler-grid {
+  display: grid;
+  grid-template-columns: auto repeat(3, 1fr);
+  gap: 6px;
+}
+
+.scheduler-day {
+  font-size: 10px;
+  color: #8a8678;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.scheduler-hour {
+  font-size: 10px;
+  color: #8a8678;
+  font-family: 'JetBrains Mono', monospace;
+  align-self: center;
+}
+
+.scheduler-cell {
+  height: 24px;
+  border-radius: 5px;
+  background: #eceae3;
+}
+
+.scheduler-result {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #8a8678;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.proj-card-lab {
+  position: relative;
+  overflow: hidden;
+}
+
+.proj-eq {
+  position: absolute;
+  top: 32px;
+  right: 30px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 30px;
+}
+
+.proj-eq-bar {
+  width: 4px;
+  height: 100%;
+  background: var(--signal);
+  border-radius: 3px;
+  transform-origin: bottom;
+}
+
+.proj-eq-bar-1 {
+  animation: eq 0.9s ease-in-out infinite;
+}
+.proj-eq-bar-2 {
+  animation: eq 1.3s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+.proj-eq-bar-3 {
+  animation: eq 0.7s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+.proj-eq-bar-4 {
+  animation: eq 1.1s ease-in-out infinite;
+  animation-delay: 0.35s;
+}
+.proj-eq-bar-5 {
+  animation: eq 1.5s ease-in-out infinite;
+  animation-delay: 0.05s;
+}
+
+.proj-card-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  margin: 18px 0 12px;
+}
+
+.proj-card-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--dim);
+  margin: 0 0 20px;
+}
+
+.proj-card-odysseus {
+  grid-column: span 2;
+  background: linear-gradient(
+    120deg,
+    var(--term-bg),
+    color-mix(in srgb, var(--term-bg) 80%, var(--accent))
+  );
+  color: #f2f0ea;
+  padding: 44px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.proj-odysseus-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  letter-spacing: -0.02em;
+  margin: 18px 0 12px;
+}
+
+.proj-odysseus-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #aab2c0;
+  margin: 0;
+  max-width: 56ch;
+}
+
+.proj-odysseus-glyph {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 72px;
+  color: rgba(255, 255, 255, 0.12);
+  animation: floaty 5s ease-in-out infinite;
+}
