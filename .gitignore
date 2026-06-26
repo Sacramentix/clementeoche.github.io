@@ -2,6 +2,8 @@
 
 # Compiled output
 /dist
+/*.js
+/*.css
 /tmp
 /out-tsc
 /bazel-out
