@@ -163,14 +163,14 @@
 
 .scheduler-day {
   font-size: 10px;
-  color: #8a8678;
+  color: #76736a;
   text-align: center;
   font-family: 'JetBrains Mono', monospace;
 }
 
 .scheduler-hour {
   font-size: 10px;
-  color: #8a8678;
+  color: #76736a;
   font-family: 'JetBrains Mono', monospace;
   align-self: center;
 }
@@ -184,7 +184,7 @@
 .scheduler-result {
   margin-top: 12px;
   font-size: 11px;
-  color: #8a8678;
+  color: #76736a;
   font-family: 'JetBrains Mono', monospace;
 }
 
